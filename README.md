@@ -6,15 +6,16 @@ AI model `nemotron-3-nano:4b` trades Kalshi 15-minute BTC up/down markets with *
 
 | Balance | Profit | Trades | Win rate | Open bets |
 |---|---|---|---|---|
-| $-1823.72 | -1923.72 | 2069 | 49% | 0 |
+| $-1812.52 | -1912.52 | 2070 | 49% | 0 |
 
 Start $100, no stop limits (balance can go negative). 30 contracts per trade, Kalshi taker fee included.
-Updated 2026-11-29 05:15 UTC.
+Updated 2026-11-29 05:30 UTC.
 
 ## Last 20 trades
 
 | Time | Side | Price | Result | P&L | Balance |
 |---|---|---|---|---|---|
+| 2026-11-29T05:19:51 | UP | $0.610 | WIN | +11.20 | $-1812.52 |
 | 2026-11-29T05:03:42 | DOWN | $0.210 | LOSS | -6.65 | $-1823.72 |
 | 2026-11-29T04:32:05 | DOWN | $0.410 | WIN | +17.19 | $-1817.07 |
 | 2026-11-29T04:17:36 | DOWN | $0.500 | LOSS | -15.53 | $-1834.26 |
@@ -34,4 +35,3 @@ Updated 2026-11-29 05:15 UTC.
 | 2026-11-29T00:17:15 | DOWN | $0.600 | WIN | +11.49 | $-1827.24 |
 | 2026-11-28T23:47:14 | DOWN | $0.580 | WIN | +12.08 | $-1838.73 |
 | 2026-11-28T23:33:12 | UP | $0.630 | LOSS | -19.39 | $-1850.81 |
-| 2026-11-28T23:17:27 | UP | $0.410 | LOSS | -12.81 | $-1831.42 |
