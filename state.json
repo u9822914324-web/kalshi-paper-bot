@@ -1,11 +1,17 @@
 {
- "balance": -2639.16,
- "wins": 1310,
- "trades": 2705,
- "pending": [],
+ "balance": -2622.58,
+ "wins": 1311,
+ "trades": 2706,
+ "pending": [
+  {
+   "time": "2026-12-19T02:18:26",
+   "ticker": "KXBTC15M-26DEC182130-30",
+   "side": "UP",
+   "price": 0.23,
+   "contracts": 30
+  }
+ ],
  "seen": [
-  "KXBTC15M-26DEC180845-45",
-  "KXBTC15M-26DEC180900-00",
   "KXBTC15M-26DEC180915-15",
   "KXBTC15M-26DEC180930-30",
   "KXBTC15M-26DEC180945-45",
@@ -53,6 +59,8 @@
   "KXBTC15M-26DEC182015-15",
   "KXBTC15M-26DEC182030-30",
   "KXBTC15M-26DEC182045-45",
-  "KXBTC15M-26DEC182100-00"
+  "KXBTC15M-26DEC182100-00",
+  "KXBTC15M-26DEC182115-15",
+  "KXBTC15M-26DEC182130-30"
  ]
 }
