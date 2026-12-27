@@ -140,7 +140,8 @@ Updated {datetime.now(timezone.utc):%Y-%m-%d %H:%M} UTC.
 |---|---|---|---|---|---|
 """ + "\n".join(lines) + "\n")
     if PUSH:
-        cmd = "git add -A && (git commit -qm 'bot: update scoreboard' || true) && git pull -q --rebase && git push -q"
+        # only the bot's own files, so nothing else gets published
+        cmd = "ls state.json trades.csv README.md 2>/dev/null | xargs git add -- && (git commit -qm 'bot: update scoreboard' || true) && git pull -q --rebase && git push -q"
         subprocess.run(cmd, shell=True, cwd=HERE)
 
 
